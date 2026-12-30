@@ -1,0 +1,17 @@
+function showimage(type){
+	let
+	img=document.getElementById("images");
+	  if(type=="image1"){
+		img.src="https://thumbs.dreamstime.com/b/seastar-out-there-some-where-hidden-gems-sea-go-explore-74357225.jpg";
+	  }
+	  else if(type=="image2"){
+		img.src="https://img.magnific.com/free-photo/closeup-shot-beautiful-butterfly-with-interesting-textures-orange-petaled-flower_181624-7640.jpg";
+	  }
+	  else if(type=="image2"){
+		img.src="https://i.pinimg.com/236x/55/86/e4/5586e442f7a97a6b163490ee8320dbdf.jpg";
+		
+	  }
+	  
+
+	  
+}
